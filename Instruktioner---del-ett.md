@@ -1,4 +1,4 @@
-# IT-HUSETS kompetenskvällar för IoT och AI
+# Kompetenskvällar för IoT och AI - del ett
 
 ![Snodd bild med IoT + AI = AIoT](https://tm.shgstatic.com/prod/public/inline-images/AIoT.png)
 ## Instruktioner för del ett
