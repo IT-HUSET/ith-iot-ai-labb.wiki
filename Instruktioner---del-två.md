@@ -19,7 +19,7 @@ Nu är det dags att börja slåss med [Azure](https://portal.azure.com) i allmä
 ## Bestäm vad du vill klassificera
 Klassificering av bilder inom AI går, - oerhört förenklat - ut på att en modell tränas med ett antal bilder av en viss typ av objekt (djur t.ex.). Vid träningen taggas/klassificeras varje bild med en klass/kategori t.ex. 'katt' eller 'hund'. Efter att modellen tränats och visat tillräckligt bra resultat vid testning kan den användas för att avgöra om bilder, som den tidigare inte sett, föreställer en hund eller en katt. 
 
-I lektionsmaterialet klassificeras frukter i en av två klasser: mogen och omogen men du kan såklart välja att klassificera vad du vill. Du behöver minst fem och helst 30 bilder av det du vill klassificera när du tränar modellen. En grundregel är att ju fler bilder att träna på desto bättre resultat.
+I lektionsmaterialet klassificeras frukter i en av två klasser: mogen och omogen men du kan såklart välja att klassificera vad du vill. Du behöver minst fem och gärna fler än 30 bilder av det du vill klassificera när du tränar modellen. En grundregel är att ju fler bilder att träna på desto bättre resultat.
 
 ## Skapa resurser i Azure
-Det som behövs för att lösa det här problemet i Azure är en [Custom Vision Service](https://www.customvision.ai/). Hoppa [hit](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/1-train-fruit-detector#task---create-a-cognitive-services-resource) i materialet för att se hur du kan göra det. 
+Det som behövs för att lösa det här problemet i Azure är en [Custom Vision Service](https://www.customvision.ai/). Hoppa [hit](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/1-train-fruit-detector#task---create-a-cognitive-services-resource) i materialet för att se hur du kan göra det. När du väljer vilken förtränad modell din modell ska bygga på väljer du *General (Compact)*
