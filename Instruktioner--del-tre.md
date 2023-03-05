@@ -2,17 +2,17 @@
 
 [Här](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/2-check-fruit-from-device) är lektionsmaterialet för del tre. Läs och begrunda 👍 
 
-Kvällens program:
+## Kvällens program:
 
-## Dragning av Jim + Q&A
+### Dragning av Jim + Q&A
 
 Förhoppningsvis fick ni igång kopplingen mellan Raspberry Pi och er kamera förra gången. Oavsett så kommer kvällen inledas med en timmes live-genomgång av Jim Bennett. Ni som var med i höstas känner definitivt igen honom och ni andra kan läsa lite om honom nedan. Jim kommer gå igenom innehållet för dagens och nästa lektion. Han kommer även gå igenom tjänster hos Azure som stödjer användning av IoT och AI. Det här är ett utmärkt tillfälle att ställa frågor om allt som rör Azure, IoT eller AI! 
 
 [Jim på nätet](https://jimbobbennett.dev/)
 ![Snodd bild med Jim Bob Bennett](https://jimbobbennett.dev/images/png/jim-resume-cover.png)
 
-## Ta en bild
-OM ni fått er kamera att fungera med er Raspberry Pi borde det rimligen gå att ta en bild och spara ner den 
+### Ta en bild
+OM ni fått er kamera att fungera med er Raspberry Pi borde det rimligen gå att ta en bild och spara ner den lokalt på er Raspberry. Har ni inte lyckats få igång kameran kanske det kan vara läge att testa med en virtuell kamera. [Här](https://github.com/microsoft/IoT-For-Beginners/blob/main/4-manufacturing/lessons/2-check-fruit-from-device/virtual-device-camera.md) hittar ni mer info runt hur ni använder Counterfit som virtuell kamera!
 
 
 
