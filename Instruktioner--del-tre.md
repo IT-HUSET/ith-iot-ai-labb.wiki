@@ -8,7 +8,7 @@
 
 Förhoppningsvis fick ni igång kopplingen mellan Raspberry Pi och er kamera förra gången. Oavsett så kommer kvällen inledas med en timmes live-genomgång av Jim Bennett. Ni som var med i höstas känner definitivt igen honom och ni andra kan läsa lite om honom nedan. Jim kommer gå igenom innehållet för dagens och nästa lektion. Han kommer även gå igenom tjänster hos Azure som stödjer användning av IoT och AI. Det här är ett utmärkt tillfälle att ställa frågor om allt som rör Azure, IoT eller AI! 
 
-[Jim på nätet](https://jimbobbennett.dev/)
+[Här bor Jim på nätet](https://jimbobbennett.dev/)
 ![Snodd bild med Jim Bob Bennett](https://jimbobbennett.dev/images/png/jim-resume-cover.png)
 
 ### Ta en bild
