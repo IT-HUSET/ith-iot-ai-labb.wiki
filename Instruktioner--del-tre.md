@@ -2,7 +2,7 @@
 
 [Här](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/2-check-fruit-from-device) är lektionsmaterialet för del tre. Läs och begrunda 👍 
 
-## Kvällens program:
+## Kvällens program
 
 ### Dragning av Jim + Q&A
 
