@@ -4,5 +4,5 @@
 ## Labbinstruktioner
 1. [Del ett](Instruktioner---del-ett) - Setup av Raspberry, os, kamera och VSCode
 1. [Del två](Instruktioner---del-två) - Setup av tjänster i Azure
-1. [Del tre](Instruktioner---del-tre) - Dragning av [Jim Bennett](https://jimbobbennett.dev/) 
+1. [Del tre](Instruktioner---del-tre) - Dragning av [Jim Bennett](https://jimbobbennett.dev/)!! 
 
