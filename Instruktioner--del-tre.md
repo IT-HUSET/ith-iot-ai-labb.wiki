@@ -14,5 +14,10 @@ Förhoppningsvis fick ni igång kopplingen mellan Raspberry Pi och er kamera fö
 ### Ta en bild
 OM ni fått er kamera att fungera med er Raspberry Pi borde det rimligen gå att ta en bild och spara ner den lokalt på er Raspberry. Har ni inte lyckats få igång kameran kanske det kan vara läge att testa med en virtuell kamera. [Här](https://github.com/microsoft/IoT-For-Beginners/blob/main/4-manufacturing/lessons/2-check-fruit-from-device/virtual-device-camera.md) hittar ni mer info runt hur ni använder Counterfit som virtuell kamera!
 
+### Jobba vidare med er modell
+Beroende på hur långt ni hunnit fortsätter ni mer er [Custom Vision-modell](https://www.customvision.ai/projects). Har ni redan tränat den och är nöjda med hur den presterar kan ni [publicera den](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/2-check-fruit-from-device#publish-your-image-classifier) så att den blir tillgänglig utifrån. Har ni inte hunnit så långt så fortsätt med att [skapa och träna](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/1-train-fruit-detector#train-an-image-classifier) modellen.
+
+Have fun!!
+
 
 
