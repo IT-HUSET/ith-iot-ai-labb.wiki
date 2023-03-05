@@ -1,10 +1,13 @@
 # Kompetenskvällar för IoT och AI - del tre
 
+[Här](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/2-check-fruit-from-device) är lektionsmaterialet för del tre. Läs och begrunda 👍 
+
+Förhoppningsvis fick ni igång kopplingen mellan Raspberry Pi och er kamera förra gången. Oavsett så kommer kvällen inledas med en genomgång av Jim Bennett. Ni som var med i höstas känner definitivt igen honom och ni andra kan läsa lite om honom nedan.
+
 ![Snodd bild med Jim Bob Bennett](https://jimbobbennett.dev/images/png/jim-resume-cover.png)
 ## Instruktioner för del tre
 
-[Här](https://youtu.be/YI772q5v3yI) är en bra genomgång av allt som tas upp nedan.
-[Här](https://github.com/microsoft/IoT-For-Beginners/tree/main/4-manufacturing/lessons/2-check-fruit-from-device) är lektionsmaterialet för del tre.
+
 
 ### Installera ett os
 
