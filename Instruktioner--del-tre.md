@@ -12,6 +12,7 @@ Förhoppningsvis fick ni igång kopplingen mellan Raspberry Pi och er kamera fö
 ![Snodd bild med Jim Bob Bennett](https://jimbobbennett.dev/images/png/jim-resume-cover.png)
 
 ### Ta en bild
+OBS! Har ni haft problem med er kamera tidigare så prova att [installera om os](https://github.com/IT-HUSET/ith-iot-ai-labb/wiki/Instruktioner---del-ett#installera-ett-os). Det kom en uppdatering i slutet av februari och det fungerade på direkten för mig!.
 OM ni fått er kamera att fungera med er Raspberry Pi borde det rimligen gå att ta en bild och spara ner den lokalt på er Raspberry. Har ni inte lyckats få igång kameran kanske det kan vara läge att testa med en virtuell kamera. [Här](https://github.com/microsoft/IoT-For-Beginners/blob/main/4-manufacturing/lessons/2-check-fruit-from-device/virtual-device-camera.md) hittar ni mer info runt hur ni använder Counterfit som virtuell kamera!
 
 ### Jobba vidare med er modell
